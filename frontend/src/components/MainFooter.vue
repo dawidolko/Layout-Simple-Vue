@@ -81,6 +81,9 @@
         </p>
       </div>
     </div>
+    <div class="footer-support">
+      <SupportLinks />
+    </div>
     <hr class="header-line-footer" />
     <p class="back-to-top hover"><a href="#main-content">Powrót na górę strony</a></p>
   </section>

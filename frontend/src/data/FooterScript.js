@@ -1,8 +1,9 @@
 import AppCarousel from "@/components/AppCarousel.vue";
+import SupportLinks from "@/components/SupportLinks.vue";
 
 export default {
   name: "MainFooter",
-  components: { AppCarousel },
+  components: { AppCarousel, SupportLinks },
   data() {
     return {
       notice: "",
