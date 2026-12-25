@@ -1,6 +1,6 @@
 <template>
   <aside class="sidebar" :class="{ collapsed: isCollapsed === true, expanded: isCollapsed === false }">
-    <div class="sidebar-content">
+    <div class="sidebar-content" @click="closeAfterLink">
       <div class="section">
         <h2>Menu</h2>
       </div>

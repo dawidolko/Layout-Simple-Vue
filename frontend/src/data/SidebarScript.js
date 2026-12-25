@@ -1,3 +1,5 @@
+const FITS_BESIDE_CONTENT = "(min-width: 1351px)";
+
 export default {
   name: "MainSidebar",
   data() {
@@ -13,9 +15,13 @@ export default {
     toggleSidebar() {
       const shownNow =
         this.isCollapsed === null
-          ? window.matchMedia("(min-width: 1251px)").matches
+          ? window.matchMedia(FITS_BESIDE_CONTENT).matches
           : !this.isCollapsed;
       this.isCollapsed = shownNow;
+    },
+    closeAfterLink(event) {
+      if (!event.target.closest("a")) return;
+      if (!window.matchMedia(FITS_BESIDE_CONTENT).matches) this.isCollapsed = true;
     },
   },
 };
