@@ -8,7 +8,7 @@ export const site = {
   name: "Simple",
   locale: "pl_PL",
   image: "/og-image.jpg",
-  imageAlt: "Simple business website layout home page",
+  imageAlt: "The home page of the Simple business layout: a tablet with charts beside the side menu",
   outDir: "dist",
   rootId: "app",
 };
