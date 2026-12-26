@@ -2,7 +2,9 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
-## Unreleased
+## 1.2 (2026-12-26)
+
+A side menu that leaves the page readable, and new pictures for shared links.
 
 - Shared links have a new picture: the page itself above a band with the logo, the name and the address.
 - The side menu no longer covers the page: it starts closed up to 1350 px, where it does not fit beside the content, and on those widths it closes after a link is chosen.
