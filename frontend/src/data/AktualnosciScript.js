@@ -1,3 +1,5 @@
+/* Slides of the news section.
+   slides: Four items fit on a wide screen, so a second, hidden set gives the loop room. */
 import AppCarousel from "@/components/AppCarousel.vue";
 
 const TEXT = {
@@ -17,9 +19,6 @@ export default {
   name: "MainAktualnosci",
   components: { AppCarousel },
   computed: {
-    /*
-      Four items fit on a wide screen, so a second, hidden set gives the loop room.
-    */
     slides() {
       return [...NEWS, ...NEWS.map((item) => ({ ...item, copy: true }))];
     },

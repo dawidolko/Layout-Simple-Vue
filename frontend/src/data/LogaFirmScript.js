@@ -1,3 +1,6 @@
+/* Slides of the company logos.
+   slides: A loop needs more slides than fit on screen. The second set is hidden from assistive technology, so
+   the logos are announced once. */
 import AppCarousel from "@/components/AppCarousel.vue";
 
 const LOGOS = [
@@ -12,10 +15,6 @@ export default {
   name: "MainLogaFirm",
   components: { AppCarousel },
   computed: {
-    /*
-      A loop needs more slides than fit on screen. The second set is hidden from
-      assistive technology, so the logos are announced once.
-    */
     slides() {
       return [...LOGOS, ...LOGOS.map((logo) => ({ ...logo, copy: true }))];
     },

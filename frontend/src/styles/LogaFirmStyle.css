@@ -1,3 +1,7 @@
+/* Styles of the company logos.
+   @media (max-width: 1250px): The logos are the last thing on the page, so room is left for the accessibility
+   button instead of letting it sit on the left arrow. */
+
 .logos-slider {
   width: 100%;
   padding: 20px 0;
@@ -33,10 +37,6 @@
   }
 }
 
-/*
-  The logos are the last thing on the page, so room is left for the accessibility
-  button instead of letting it sit on the left arrow.
-*/
 @media (max-width: 1250px) {
   .logos-slider {
     padding-bottom: 76px;

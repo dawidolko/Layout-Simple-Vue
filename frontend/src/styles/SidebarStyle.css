@@ -1,3 +1,7 @@
+/* Styles of the side menu.
+   @media (max-width: 1350px): Below this width the open menu would cover the page, so it starts closed and
+   leaves only its toggle on screen. */
+
 .sidebar {
   position: fixed;
   left: 0;
@@ -139,10 +143,6 @@ hr {
   }
 }
 
-/*
-  Below this width the open menu would cover the page, so it starts closed and leaves
-  only its toggle on screen.
-*/
 @media (max-width: 1350px) {
   .sidebar:not(.expanded) {
     width: 0;

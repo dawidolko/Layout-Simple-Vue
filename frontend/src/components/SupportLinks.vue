@@ -2,6 +2,7 @@
   Footer support block: GitHub Sponsors, Buy Coffee and the Install app
   button (shown by /pwa.js when the browser can install the site), in the
   Simple navy palette. Texts are Polish, like the rest of the page.
+  @media (max-width: 767px): On phones the page ends below the floating support and accessibility buttons.
 -->
 <template>
   <section class="sk-support" aria-labelledby="sk-support-lead">
@@ -34,7 +35,6 @@
   text-align: left;
 }
 
-/* On phones the page ends below the floating support and accessibility buttons. */
 @media (max-width: 767px) {
   .app-root > * > footer,
   .app-root footer:last-of-type {

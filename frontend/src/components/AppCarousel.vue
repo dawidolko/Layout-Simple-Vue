@@ -1,3 +1,11 @@
+<!-- The carousel used by the slider, the news and the logos.
+     Embla moves the slides, so looping, dragging and touch come from one tested code path. It repositions
+     slides instead of cloning them, which is why a loop has no frame where a duplicate is swapped for the
+     original. Autoplay stays here rather than in the Embla plugin because it has more reasons to wait than
+     the plugin knows about: a pointer over the carousel, keyboard focus inside it, a hidden tab, the pause
+     button and the reduced motion setting.
+     markVisible: Slides outside the viewport stay in the DOM for the loop, so they are hidden from assistive
+     technology while off screen. -->
 <template>
   <section
     class="carousel"
@@ -63,15 +71,6 @@
 <script>
 import EmblaCarousel from "embla-carousel";
 
-/*
-  Embla moves the slides, so looping, dragging and touch come from one tested code
-  path. It repositions slides instead of cloning them, which is why a loop has no
-  frame where a duplicate is swapped for the original.
-
-  Autoplay stays here rather than in the Embla plugin because it has more reasons to
-  wait than the plugin knows about: a pointer over the carousel, keyboard focus inside
-  it, a hidden tab, the pause button and the reduced motion setting.
-*/
 export default {
   name: "AppCarousel",
   props: {
@@ -147,10 +146,6 @@ export default {
       this.selected = this.embla.selectedScrollSnap();
       this.schedule();
     },
-    /*
-      Slides outside the viewport stay in the DOM for the loop, so they are hidden from
-      assistive technology while off screen.
-    */
     markVisible() {
       const inView = this.embla.slidesInView();
       this.embla.slideNodes().forEach((slide, index) => {

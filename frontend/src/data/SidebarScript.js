@@ -1,13 +1,12 @@
+/* State of the side menu.
+   isCollapsed: Null means the visitor has not chosen yet. The stylesheet then decides from the screen width,
+   so the prerendered page is right before any script has run. */
 const FITS_BESIDE_CONTENT = "(min-width: 1351px)";
 
 export default {
   name: "MainSidebar",
   data() {
     return {
-      /*
-        Null means the visitor has not chosen yet. The stylesheet then decides from the
-        screen width, so the prerendered page is right before any script has run.
-      */
       isCollapsed: null,
     };
   },

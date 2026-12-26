@@ -1,3 +1,6 @@
+/* State of the question form in the footer.
+   sendQuestion: This is a demonstration layout with no mail service behind it, so the form says so rather
+   than reloading the page and losing what was typed. */
 import AppCarousel from "@/components/AppCarousel.vue";
 import SupportLinks from "@/components/SupportLinks.vue";
 
@@ -41,10 +44,6 @@ export default {
     };
   },
   methods: {
-    /*
-      This is a demonstration layout with no mail service behind it, so the form says
-      so rather than reloading the page and losing what was typed.
-    */
     sendQuestion() {
       this.notice = "To wersja demonstracyjna: wiadomość nie została wysłana.";
     },

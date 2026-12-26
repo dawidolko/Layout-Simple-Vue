@@ -1,9 +1,7 @@
+<!-- The home page.
+     The skip link is the first focusable element: it lets a keyboard user skip the navigation and land on the page content. -->
 <template>
   <div class="home">
-    <!--
-      First focusable element: lets a keyboard user skip the navigation and
-      land on the page content.
-    -->
     <a class="skip-link" href="#main-content">Przejdź do treści</a>
     <header>
       <MainNavbar />
